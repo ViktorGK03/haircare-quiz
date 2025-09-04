@@ -1,0 +1,144 @@
+.question-page {
+    position: relative;
+    width: 100%;
+    min-height: 1024px;
+    background: #ffffff;
+    font-family: 'Proxima Nova', sans-serif;
+}
+
+.question-frame {
+    position: absolute;
+    width: 786px;
+    height: 244px;
+    left: 50%;
+    top: 352px;
+    transform: translateX(-50%);
+}
+
+.question-text-frame {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 583px;
+    height: 88px;
+    margin: 0 auto;
+}
+
+.question-text {
+    font-family: 'Grange', sans-serif;
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 110%;
+    text-align: center;
+    color: #1c2635;
+}
+
+.question-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.options-frame {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 32px;
+}
+
+.option-button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 14px 40px 14px 20px;
+    gap: 8px;
+    width: 189px;
+    height: 44px;
+    border: 1px solid #5bc1ed;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #1c2635;
+    transition: all 0.2s ease;
+}
+    .option-button:hover {
+        background-color: #eef7fb; /* subtle hover effect */
+    }
+
+    .option-button.selected {
+        background-color: #aadff3;
+        border-color: #5BC1ED;
+    }
+
+.navigation-frame {
+    display: flex;
+    justify-content: space-between; /* back left, next right */
+    margin-top: 20px; /* space from answers */
+    width: 100%; /* match question card width */
+}
+
+.back-button,
+.next-button {
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+
+.back-button {
+    background: transparent;
+    color: #677487;
+    text-decoration: underline;
+}
+
+.next-button {
+    background: #C4EDFF;
+    color: #1C2635;
+}
+
+    .next-button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+
+
+.progress-circle {
+    position: absolute;
+    width: 101px;
+    height: 101px;
+    right: 50px; /* adjust to match Figma */
+    top: 352px; /* adjust to match Figma */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    .progress-circle svg {
+        width: 101px;
+        height: 101px;
+        transform: rotate(-90deg); /* start progress from top */
+    }
+
+    .progress-circle path {
+        transition: stroke-dasharray 0.3s ease; /* smooth progress fill */
+    }
+
+.progress-circle-inner {
+    position: absolute;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    color: #1C2635;
+}
+
+
+
+

@@ -1,0 +1,109 @@
+
+.results-page {
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background: url("../assets/results-bg.jpg") no-repeat center center; background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    text-align: center;
+    color: #ffffff;
+    max-width: 700px;
+}
+
+    .hero-overlay h1 {
+        font-family: Arial, serif;
+        font-weight: 600;
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    .hero-overlay p {
+        font-size: 16px;
+        line-height: 150%;
+        margin-bottom: 24px;
+    }
+
+.retake-btn {
+    padding: 12px 28px;
+    border: 1px solid #ffffff;
+    background: transparent;
+    color: #ffffff;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Recommendations Section */
+.recommendations {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin: 60px auto;
+    max-width: 1200px;
+    align-items: flex-start;
+}
+
+.routine-card {
+    background: #f3faff;
+    padding: 24px;
+    border-radius: 12px;
+    width: 280px;
+    height: 350px;
+}
+
+    .routine-card h2 {
+        font-family: Arial, serif;
+        font-size: 24px;
+        margin-bottom: 16px;
+    }
+
+    .routine-card p {
+        font-family: Arial, serif;
+        font-size: 18px;
+        line-height: 150%;
+    }
+
+/* Products */
+.products-container {
+    display: flex;
+    gap: 24px;
+    position: relative;
+}
+
+.next-arrow {
+    position: absolute;
+    right: -40px;
+    top: 40%;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Pagination dots */
+.pagination-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 40px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #e3e3e3;
+    cursor: pointer;
+}
+
+    .dot.active {
+        background: #5bc1ed;
+    }
