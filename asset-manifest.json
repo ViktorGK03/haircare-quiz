@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/haircare-quiz/static/css/main.a437876f.css",
+    "main.js": "/haircare-quiz/static/js/main.1e3364b9.js",
+    "static/js/453.12173552.chunk.js": "/haircare-quiz/static/js/453.12173552.chunk.js",
+    "static/media/pexels-taryn-elliott-4426553.jpg": "/haircare-quiz/static/media/pexels-taryn-elliott-4426553.02cd1a7a63375cba120d.jpg",
+    "static/media/results-bg.jpg": "/haircare-quiz/static/media/results-bg.0e948cf30d2a79be8384.jpg",
+    "index.html": "/haircare-quiz/index.html",
+    "main.a437876f.css.map": "/haircare-quiz/static/css/main.a437876f.css.map",
+    "main.1e3364b9.js.map": "/haircare-quiz/static/js/main.1e3364b9.js.map",
+    "453.12173552.chunk.js.map": "/haircare-quiz/static/js/453.12173552.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a437876f.css",
+    "static/js/main.1e3364b9.js"
+  ]
+}
